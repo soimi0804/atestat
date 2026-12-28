@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Evolutia graficelor in jocurile video</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#continut">Sari la conținut</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">EG</span> Evolutia graficelor in jocurile video</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation">Meniu</button>
+      <nav id="navigation" aria-label="Navigare principală">
+        <a href="index.html">Acasă</a>
+        <a href="istorie.html">Istoric</a>
+        <a href="tehnici.html">Tehnologii</a>
+        <a href="comparatie.html">Comparație</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="surse.html">Bibliografie</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="continut" class="container">
+
+    <section class="page-intro">
+      <p class="label">06 / Contact</p><h1>Despre autor</h1>
+      <p class="lead">Acesta este un proiect web educațional despre istoria și tehnicile graficii de joc.</p>
+    </section>
+    <div class="contact-layout">
+      <section class="author">
+        <h2>Autorul proiectului</h2>
+        <p><strong>Nume</strong> · --</p>
+        <p><strong>Liceu și clasă</strong> · --</p>
+        <p>Elev în clasa a XII-a · Atestat la informatică</p>
+        <p>Proiect realizat cu HTML, CSS și JavaScript. Scopul său este prezentarea accesibilă a evoluției grafice și a principalelor tehnici de randare.</p>
+      </section>
+      <section>
+        <h2>Trimite-mi un mesaj</h2>
+        <form id="contact-form">
+          <label for="nume">Nume</label>
+          <input id="nume" name="nume" required maxlength="80" autocomplete="name">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required maxlength="150" autocomplete="email">
+          <label for="mesaj">Mesaj</label>
+          <textarea id="mesaj" name="mesaj" required minlength="10" maxlength="2000" rows="6"></textarea>
+          <button class="button" type="submit">Pregătește e-mailul</button>
+          <p id="status" role="status">Mesajul se deschide în aplicația de e-mail. Completează destinatarul înainte de trimitere.</p>
+        </form>
+      </section>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Evolutia graficelor in jocurile video · Proiect de atestat</span>
+      <a href="surse.html">Surse și credite</a>
+    </div>
+  </footer>
+</body>
+</html>

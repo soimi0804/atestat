@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tehnologii | Evolutia graficelor in jocurile video</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#continut">Sari la conținut</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">EG</span> Pixel Atlas</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation">Meniu</button>
+      <nav id="navigation" aria-label="Navigare principală">
+        <a href="index.html">Acasă</a>
+        <a href="istorie.html">Istoric</a>
+        <a href="tehnici.html" aria-current="page">Tehnologii</a>
+        <a href="comparatie.html">Comparație</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="surse.html">Bibliografie</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="continut" class="container">
+
+    <section class="page-intro">
+      <p class="label">02 / Tehnologii</p>
+      <h1>Cum se formează imaginea</h1>
+      <p class="lead">Un motor grafic construiește fiecare cadru pornind de la geometrie, materiale, cameră și surse de lumină.</p>
+    </section>
+    <section class="tech-section">
+      <div><p class="label">01 / Grafică 2D</p><h2>Pixel art și sprite-uri</h2>
+        <p>Pixel art este un stil în care pixelii sunt plasați atent pentru a defini forme și culori. Un sprite este o imagine 2D afișată în scenă, de exemplu un personaj. Mai multe cadre succesive pot crea o animație.</p>
+        <p>În SuperTux, contururile clare și paleta restrânsă ajută jucătorul să distingă platformele de fundal.</p></div>
+      <figure><img src="assets/images/supertux.jpg" alt="Sprite și decor pixelat din SuperTux"><figcaption>SuperTux · Exemplu de grafică 2D</figcaption></figure>
+    </section>
+    <section class="tech-section">
+      <div><p class="label">02 / Geometrie</p><h2>Poligoane și modele 3D</h2>
+        <p>Un model 3D este descris prin vârfuri și fețe. Triunghiurile sunt frecvente deoarece definesc o suprafață plană. Un model cu puține poligoane poate avea un aspect stilizat și costuri reduse de afișare.</p>
+        <p>Imaginea arată aceeași casă ca rețea de muchii, suprafață umbrită și model texturat.</p></div>
+      <figure><img src="assets/images/model.png" alt="Etapele modelării unei case, de la rețea la textură"><figcaption>Model de casă · Drummyfish, CC0</figcaption></figure>
+    </section>
+    <section class="reading-section">
+      <p class="label">03 / Afișare</p><h2>Rasterizare și shadere</h2>
+      <p>Rasterizarea stabilește ce zone ale ecranului sunt acoperite de triunghiurile proiectate. Pentru fiecare fragment, un shader poate calcula culoarea folosind textura, normala suprafeței și lumina. Testul de adâncime ajută la ascunderea suprafețelor aflate în spate.</p>
+      <ol class="steps"><li>Modelul este proiectat din perspectiva camerei.</li><li>Triunghiurile sunt transformate în fragmente.</li><li>Shaderele calculează aspectul, iar rezultatul este combinat în imagine.</li></ol>
+    </section>
+    <section class="tech-section">
+      <div><p class="label">04 / Iluminare</p><h2>Ray tracing</h2>
+        <p>Ray tracing urmărește raze prin scenă pentru a calcula intersecțiile cu suprafețele. Astfel pot fi simulate reflexii, umbre și contribuții ale luminii indirecte. În jocuri, rezultatul este adesea combinat cu rasterizarea pentru a menține un număr bun de cadre pe secundă.</p>
+        <p>Exemplul este o randare offline prin path tracing, o tehnică din familia ray tracing. Sferele lucioase reflectă obiectele și lumina din jur.</p></div>
+      <figure><img src="assets/images/path-tracing.png" alt="Sfere reflectante într-o scenă randată prin path tracing"><figcaption>Path tracing · Qutorial, CC BY-SA 4.0, redimensionată</figcaption></figure>
+    </section>
+    <section class="reading-section">
+      <p class="label">05 / Reconstrucție</p><h2>Upscaling cu AI</h2>
+      <p>O imagine poate fi randată la o rezoluție mai mică și reconstruită la rezoluția ecranului. Metode precum DLSS Super Resolution folosesc un model antrenat și informații din cadre succesive pentru a estima detalii. Vectorii de mișcare ajută la alinierea cadrelor.</p>
+      <p>Reconstrucția poate crește performanța, însă obiectele subțiri sau mișcarea rapidă pot produce artefacte. Calitatea depinde de rezoluția inițială și de implementare.</p>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Evolutia graficelor in jocurile video · Proiect de atestat</span>
+      <a href="surse.html">Surse și credite</a>
+    </div>
+  </footer>
+</body>
+</html>

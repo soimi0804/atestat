@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerie | Evolutia graficelor in jocurile video</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#continut">Sari la conținut</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">EG</span> Evolutia graficelor in jocurile video</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation">Meniu</button>
+      <nav id="navigation" aria-label="Navigare principală">
+        <a href="index.html">Acasă</a>
+        <a href="istorie.html">Istoric</a>
+        <a href="tehnici.html">Tehnologii</a>
+        <a href="comparatie.html">Comparație</a>
+        <a href="galerie.html" aria-current="page">Galerie</a>
+        <a href="surse.html">Bibliografie</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="continut" class="container">
+
+    <section class="page-intro">
+      <p class="label">04 / Galerie</p><h1>Arhivă de imagini</h1>
+      <p class="lead">Deschide o imagine pentru a vedea detaliile și explicația ei. Creditele complete se găsesc în bibliografie.</p>
+    </section>
+    <section class="gallery-grid" aria-label="Imagini din arhivă">
+      <a class="gallery-item" href="assets/images/tennis-for-two.jpg" data-caption="Tennis for Two · Reproducerea jocului din 1958">
+        <img src="assets/images/tennis-for-two.jpg" alt="Osciloscop și comenzi Tennis for Two" loading="lazy"><span>Tennis for Two <small>1950 · Reproducere</small></span></a>
+      <a class="gallery-item" href="assets/images/spacewar.jpg" data-caption="Spacewar! · Ecran PDP-1">
+        <img src="assets/images/spacewar.jpg" alt="Ecran PDP-1 cu Spacewar!" loading="lazy"><span>Spacewar! <small>1960 · Grafică vectorială</small></span></a>
+      <a class="gallery-item" href="assets/images/pong.png" data-caption="Pong · Forme geometrice simple">
+        <img src="assets/images/pong.png" alt="Pong cu două palete" loading="lazy"><span>Pong <small>Forme 2D</small></span></a>
+      <a class="gallery-item" href="assets/images/nethack.png" data-caption="NetHack · Reprezentare prin caractere">
+        <img src="assets/images/nethack.png" alt="Interfață NetHack cu simboluri" loading="lazy"><span>NetHack <small>Caractere</small></span></a>
+      <a class="gallery-item" href="assets/images/gltron.png" data-caption="GLTron · Geometrie 3D simplă">
+        <img src="assets/images/gltron.png" alt="Arena 3D din GLTron" loading="lazy"><span>GLTron <small>Geometrie 3D</small></span></a>
+      <a class="gallery-item" href="assets/images/supertux.jpg" data-caption="SuperTux · Sprite-uri și decor 2D">
+        <img src="assets/images/supertux.jpg" alt="Platforme și personaj în SuperTux" loading="lazy"><span>SuperTux <small>Pixel art</small></span></a>
+      <a class="gallery-item" href="assets/images/kart.jpg" data-caption="SuperTuxKart 0.8 · Circuit 3D">
+        <img src="assets/images/kart.jpg" alt="Circuit insular din SuperTuxKart" loading="lazy"><span>SuperTuxKart <small>Scenă 3D</small></span></a>
+      <a class="gallery-item" href="assets/images/model.png" data-caption="Model de casă · Rețea, umbrire și textură">
+        <img src="assets/images/model.png" alt="Patru etape ale modelului unei case" loading="lazy"><span>Model 3D <small>Geometrie și textură</small></span></a>
+      <a class="gallery-item" href="assets/images/path-tracing.png" data-caption="Path tracing · Reflexii într-o randare offline">
+        <img src="assets/images/path-tracing.png" alt="Sfere reflectante randate prin path tracing" loading="lazy"><span>Path tracing <small>Iluminare</small></span></a>
+      <a class="gallery-item" href="assets/images/veloren.jpg" data-caption="Veloren · Peisaj 3D stilizat">
+        <img src="assets/images/veloren.jpg" alt="Peisaj montan în Veloren" loading="lazy"><span>Veloren <small>Peisaj 3D</small></span></a>
+      <a class="gallery-item" href="assets/images/village.png" data-caption="0 A.D. · Sat și teren, captură din 2022">
+        <img src="assets/images/village.png" alt="Sat și vegetație în 0 A.D." loading="lazy"><span>0 A.D. <small>Scenă de strategie 3D</small></span></a>
+    </section>
+    <dialog id="lightbox" class="lightbox">
+      <button id="close-lightbox" type="button" aria-label="Închide imaginea">Închide ×</button>
+      <figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+    </dialog>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Evolutia graficelor in jocurile video · Proiect de atestat</span>
+      <a href="surse.html">Surse și credite</a>
+    </div>
+  </footer>
+</body>
+</html>
